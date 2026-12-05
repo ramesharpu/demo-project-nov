@@ -51,3 +51,14 @@ def test_power(a, b, expected):
 def test_power_zero_with_negative_exponent():
     with pytest.raises(ValueError, match="Cannot raise zero to a negative power"):
         power(0, -1)
+
+@pytest.mark.parametrize(
+    ("a", "b", "expected"),
+    [(4, 0.5, 2.0), (2, -1, 0.5), (0, 0, 1)],
+)
+def test_power_fractional_negative_and_zero_cases(a, b, expected):
+    assert power(a, b) == pytest.approx(expected)
+
+
+def test_add_floats():
+    assert add(0.1, 0.2) == pytest.approx(0.3)

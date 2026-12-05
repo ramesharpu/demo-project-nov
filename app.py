@@ -1,4 +1,4 @@
-def add(a, b):
+def add(a: float, b: float) -> float:
     """Return the sum of two values.
 
     Args:
@@ -11,7 +11,7 @@ def add(a, b):
     return a + b
 
 
-def subtract(a, b):
+def subtract(a: float, b: float) -> float:
     """Subtract one value from another.
 
     Args:
@@ -24,7 +24,7 @@ def subtract(a, b):
     return a - b
 
 
-def multiply(a, b):
+def multiply(a: float, b: float) -> float:
     """Return the product of two values.
 
     Args:
@@ -37,7 +37,7 @@ def multiply(a, b):
     return a * b
 
 
-def divide(a, b):
+def divide(a: float, b: float) -> float:
     """Divide one value by another.
 
     Args:
@@ -55,7 +55,7 @@ def divide(a, b):
     return a / b
 
 
-def power(a, b):
+def power(a: float, b: float) -> float:
     """Raise a value to the specified power.
 
     Args:
