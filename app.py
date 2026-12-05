@@ -55,19 +55,3 @@ def divide(a: float, b: float) -> float:
     return a / b
 
 
-def power(a: float, b: float) -> float:
-    """Raise a value to the specified power.
-
-    Args:
-        a: The base value.
-        b: The exponent.
-
-    Returns:
-        ``a`` raised to the power of ``b``.
-
-    Raises:
-        ValueError: If ``a`` is zero and ``b`` is negative.
-    """
-    if a == 0 and b < 0:
-        raise ValueError("Cannot raise zero to a negative power.")
-    return a ** b
